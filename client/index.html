@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>无人自助茶室</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="page-home" class="page active">
+      <div class="header">
+        <h1>🍵 无人自助茶室</h1>
+        <p class="subtitle">选择包厢，开启您的品茶之旅</p>
+      </div>
+      <div class="room-list" id="room-list"></div>
+    </div>
+
+    <div id="page-menu" class="page">
+      <div class="header">
+        <button class="back-btn" onclick="goHome()">← 返回</button>
+        <h1 id="menu-room-name">选择茶品</h1>
+      </div>
+      <div class="tea-list" id="tea-list"></div>
+      <div class="cart-bar" id="cart-bar">
+        <div class="cart-info">
+          <span>已选: <span id="cart-count">0</span> 件</span>
+          <span class="cart-total">¥<span id="cart-total">0</span></span>
+        </div>
+        <button class="submit-btn" onclick="submitOrder()">确认下单</button>
+      </div>
+    </div>
+
+    <div id="page-room" class="page">
+      <div class="header">
+        <button class="back-btn" onclick="goHome()">← 返回</button>
+        <h1 id="room-name">包厢控制台</h1>
+      </div>
+      <div class="room-status" id="room-status"></div>
+      
+      <div class="control-panel">
+        <div class="control-section">
+          <h3>🚪 门禁控制</h3>
+          <button class="action-btn primary" id="btn-open-door" onclick="openDoor()">
+            扫码开门
+          </button>
+        </div>
+
+        <div class="control-section">
+          <h3>💡 灯光控制</h3>
+          <div class="light-types" id="light-types"></div>
+          <div class="brightness-control">
+            <label>亮度: <span id="brightness-value">0</span>%</label>
+            <input type="range" id="brightness-slider" min="0" max="100" value="0" oninput="updateBrightness(this.value)">
+          </div>
+        </div>
+
+        <div class="control-section">
+          <h3>🎵 背景音乐</h3>
+          <div class="music-list" id="music-list"></div>
+          <button class="action-btn" id="btn-music-toggle" onclick="toggleMusic()">
+            暂停播放
+          </button>
+        </div>
+
+        <div class="control-section">
+          <h3>📋 订单信息</h3>
+          <div id="order-info" class="order-info"></div>
+        </div>
+
+        <div class="control-section">
+          <h3>🧹 紧急服务</h3>
+          <button class="action-btn warning" id="btn-cleanup" onclick="callCleanup()">
+            🚨 一键呼叫保洁
+          </button>
+        </div>
+
+        <div class="control-section">
+          <button class="action-btn danger" onclick="checkout()">
+            退房结算
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tea_001",
+    "name": "龙井绿茶",
+    "price": 28,
+    "description": "清香淡雅，回味甘甜",
+    "category": "绿茶"
+  },
+  {
+    "id": "tea_002",
+    "name": "正山小种",
+    "price": 32,
+    "description": "红茶经典，桂圆香气",
+    "category": "红茶"
+  },
+  {
+    "id": "tea_003",
+    "name": "白毫银针",
+    "price": 45,
+    "description": "白茶珍品，毫香显著",
+    "category": "白茶"
+  },
+  {
+    "id": "tea_004",
+    "name": "铁观音",
+    "price": 35,
+    "description": "七泡有余香，观音韵",
+    "category": "乌龙茶"
+  },
+  {
+    "id": "tea_005",
+    "name": "普洱熟茶",
+    "price": 38,
+    "description": "陈香醇厚，暖胃养生",
+    "category": "普洱茶"
+  },
+  {
+    "id": "tea_006",
+    "name": "碧螺春",
+    "price": 30,
+    "description": "洞庭山名茶，花果香",
+    "category": "绿茶"
+  }
+]

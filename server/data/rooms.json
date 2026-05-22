@@ -1,0 +1,67 @@
+[
+  {
+    "id": "room_001",
+    "name": "竹韵阁",
+    "status": "已通电",
+    "power": true,
+    "light": {
+      "type": "暖白",
+      "brightness": 80
+    },
+    "music": {
+      "name": "高山流水",
+      "playing": true
+    },
+    "door": {
+      "locked": false,
+      "open": false
+    },
+    "lastOrder": {
+      "orderId": "83e7dd4a-edca-4c7f-b8f9-57d7a40535d5",
+      "totalAmount": 91,
+      "createdAt": "2026-05-21T02:20:52.271Z"
+    }
+  },
+  {
+    "id": "room_002",
+    "name": "梅香轩",
+    "status": "待清理",
+    "power": true,
+    "light": {
+      "type": "暖白",
+      "brightness": 80
+    },
+    "music": {
+      "name": "高山流水",
+      "playing": true
+    },
+    "door": {
+      "locked": false,
+      "open": false
+    },
+    "lastOrder": {
+      "orderId": "46cbc2a5-80d2-4e85-a02c-d77ddc9c6158",
+      "totalAmount": 32,
+      "createdAt": "2026-05-21T02:31:59.128Z"
+    }
+  },
+  {
+    "id": "room_003",
+    "name": "兰亭居",
+    "status": "空闲",
+    "power": false,
+    "light": {
+      "type": "关闭",
+      "brightness": 0
+    },
+    "music": {
+      "name": "无",
+      "playing": false
+    },
+    "door": {
+      "locked": true,
+      "open": false
+    },
+    "lastOrder": null
+  }
+]
